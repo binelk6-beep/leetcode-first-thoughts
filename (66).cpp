@@ -9,7 +9,7 @@ public:
             if (tail == 0) {
                 digits[0] = 1; digits.push_back(0);
                 return digits;
-            }//处理特殊情况9
+            }//处理特殊情况
             else {
                 digits[tail] = 0; carry = 1; tail--;
             }
